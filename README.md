@@ -16,13 +16,6 @@ Abra uma pasta de cada vez no VS Code.
 5. Tire print da tela do Wokwi rodando o Hello World.
 6. Abra `extra_dht22_comfort_tflm` e repita o build/simulacao se quiser entregar o extra.
 
-## Prints para entregar
-
-- Wokwi rodando o Hello World.
-- Monitor serial com linhas `Hello World TFLM`.
-- Build sem erros (`Project build complete`).
-- Para o extra: Wokwi com DHT22 e monitor serial com `DHT22 + TFLM`.
-
 ## Observacao sobre ESP-IDF
 
 A biblioteca `espressif/esp-tflite-micro` e instalada pelo ESP Component Manager durante o build. Se houver erro com a versao ESP-IDF v6.0.1, instale tambem ESP-IDF v5.5.x no ESP-IDF Installation Manager e selecione essa versao para estes projetos.
