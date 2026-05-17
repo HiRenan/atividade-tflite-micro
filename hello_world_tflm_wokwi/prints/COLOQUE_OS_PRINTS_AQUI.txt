@@ -1,0 +1,1 @@
+Salve aqui os prints pedidos pela atividade: Wokwi rodando, monitor serial, build sem erros e, se usar o extra, sensor DHT22 com leituras.

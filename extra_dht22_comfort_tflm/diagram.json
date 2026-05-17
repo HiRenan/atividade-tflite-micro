@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "author": "Aluno",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": -70,
+      "left": 260,
+      "attrs": {
+        "temperature": "24",
+        "humidity": "55"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "dht1:VCC",
+      "esp:3V3",
+      "red",
+      [
+        "h-30",
+        "v90"
+      ]
+    ],
+    [
+      "dht1:GND",
+      "esp:GND.1",
+      "black",
+      [
+        "h-50",
+        "v110"
+      ]
+    ],
+    [
+      "dht1:SDA",
+      "esp:4",
+      "green",
+      [
+        "h-70",
+        "v80"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

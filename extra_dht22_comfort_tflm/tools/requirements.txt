@@ -1,0 +1,5 @@
+numpy
+scikit-learn
+flatbuffers
+tflite
+ai-edge-litert
